@@ -1,4 +1,4 @@
-# FAQS:
+## FAQS:
 
 **How to contribute:**   
 1- [setup the application locally](https://github.com/pbgnz/tellme/wiki/TellMe-how-to-setup-the-application-locally)  
