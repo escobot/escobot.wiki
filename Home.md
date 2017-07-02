@@ -6,6 +6,6 @@
 3- [create your microservices](https://github.com/pbgnz/tellme/wiki/TellMe-how-to-create-awesome-microservices)  
 
 **Where did you learn how to do this?**  
-I took two Node.js courses on Lynda on enterprise scale node.js applications 
+I took two Node.js courses on Lynda on enterprise scale applications 
 
 **If you have any questions contact me**
