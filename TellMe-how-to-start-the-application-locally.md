@@ -28,3 +28,7 @@ tellme the weather in Paris
 tellme the time in Rome    
 
 ![yay](https://user-images.githubusercontent.com/20388583/27765660-d8410f0a-5e85-11e7-9bbf-6efb139ba055.png)
+
+
+### What's next? 
+[create AWESOME microservices](https://github.com/pbgnz/tellme/wiki/TellMe-how-to-create-awesome-microservices)
