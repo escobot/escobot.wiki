@@ -55,3 +55,6 @@ TellMe uses various API keys, namely;
   WEATHER_TOKEN = YOUR_WEATHER_API_KEY
   TELLME_API_TOKEN = HUEDHUEDUHEHWQ5weOBXco
 ```
+
+### What's next? 
+[have the application START the application locally](https://github.com/pbgnz/tellme/wiki/TellMe-how-to-start-the-application-locally)
