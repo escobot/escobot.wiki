@@ -57,4 +57,4 @@ TellMe uses various API keys, namely;
 ```
 
 ### What's next? 
-[have the application START the application locally](https://github.com/pbgnz/tellme/wiki/TellMe-how-to-start-the-application-locally)
+[how to START the application locally](https://github.com/pbgnz/tellme/wiki/TellMe-how-to-start-the-application-locally)
