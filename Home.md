@@ -9,7 +9,4 @@
 **Q:**  How can I create microservices for TellMe?:  
 **A:** Follow this short tutorial:  [create your microservices](https://github.com/pbgnz/tellme/wiki/TellMe-how-to-create-awesome-microservices)   
 
-**Q:**  Where did you learn how to do this?   
-**A:** I took two enterprise scale applications with Node.js courses on Lynda 
-
 If you have any questions contact me
