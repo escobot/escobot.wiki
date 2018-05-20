@@ -1,4 +1,4 @@
-requirements: 
+requirements:   
 1- [Setup the application locally](https://github.com/escobot/escobot/wiki/1--How-to-setup-the-application-locally) 
 
 ### Start the main application (Escobot)
