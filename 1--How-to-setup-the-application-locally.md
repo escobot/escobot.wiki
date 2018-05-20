@@ -25,4 +25,4 @@ Escobot uses various API keys, namely;
 take a look at the [example env file](https://github.com/escobot/escobot/blob/master/env_example.txt) 
 
 ### What's next? 
-[how to START the application locally](https://github.com/pbgnz/tellme/wiki/TellMe-how-to-start-the-application-locally)
+[How to start the application locally](https://github.com/escobot/escobot/wiki/2--how-to-start-the-application-locally)
