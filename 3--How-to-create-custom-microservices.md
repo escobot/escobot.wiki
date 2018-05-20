@@ -1,6 +1,6 @@
 requirements:  
-1- [Have Escobot up and running locally](https://github.com/pbgnz/tellme/wiki/TellMe-how-to-setup-the-application-locally)  
-2- [Know how to start Escobot locally](https://github.com/pbgnz/tellme/wiki/TellMe-how-to-start-the-application-locally)  
+1- [Have Escobot up and running locally](https://github.com/escobot/escobot/wiki/1--How-to-setup-the-application-locally)  
+2- [Know how to start Escobot locally](https://github.com/escobot/escobot/wiki/2--how-to-start-the-application-locally)  
 
 It is simple to add new microservices to Escobot and make it more customizable.
 
